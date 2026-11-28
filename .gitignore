@@ -1,0 +1,36 @@
+# Build outputs
+bin/
+obj/
+out/
+build/
+dist/
+artifacts/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Android / emulator local state
+.android/
+.gradle/
+local.properties
+*.avd/
+*.img
+*.qcow2
+*.vdi
+*.vhdx
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+secrets/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
